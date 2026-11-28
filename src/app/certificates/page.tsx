@@ -1,3 +1,4 @@
+
 import {
   Column,
   Heading,
@@ -8,130 +9,126 @@ import {
   Row,
   Tag,
 } from "@once-ui-system/core";
+
 import { baseURL, person } from "@/resources";
 
 const certificates = [
   {
-    title: "Junior Web Programmer",
-    issuer: "Professional Certification",
-    date: "3 June 2026 - 3 June 2029",
-    category: "Professional Certification",
-    image: "/images/certificates/jwp.jpeg",
-  },
-  {
-    title: "Computer and Network Engineering Competency Test",
-    issuer: "SMK Muhammadiyah 1 Sukoharjo",
-    date: "April 2022",
-    category: "Technical Competency",
-    image: "/images/certificates/tkj.jpeg",
-  },
-  {
-    title: "English Proficiency Test",
+    title: "English Proficiency Test (TOEFL Prediction)",
     issuer: "English Proficiency Test",
-    date: "Please update",
-    category: "Language",
-    image: "/images/certificates/ept.jpeg",
-  },
-
-  {
-    title: "Secure The Future: Strategic Keamanan di Era Inovasi Digital",
-    issuer: "Seminar Nasional - Universitas Duta Bangsa",
-    date: "28 June 2025",
-    category: "Seminar",
-    image: "/images/certificates/securethefuture.jpeg",
+    date: "Details to be updated",
+    description:
+      "English proficiency assessment covering listening comprehension, structure and written expression, and reading comprehension.",
+    image: "/images/certificates/toefl-certificate.png",
+    category: "Language Certification",
   },
   {
-    title: "Seminar Nasional Teknologi Informasi dan Bisnis (SENATIB)",
-    issuer: "Universitas Duta Bangsa",
-    date: "2025",
-    category: "Seminar",
-    image: "/images/certificates/senatib.jpeg",
+    title: "Internship Completion Certificate",
+    issuer: "Perumda Air Minum Kota Surakarta",
+    date: "February 2026 – Present",
+    description:
+      "Completed an internship in the Customer Service (Call Center & Marketing) Division. Responsibilities included handling customer complaints, providing service information, managing complaint data, coordinating follow-ups with related divisions, processing data using Microsoft Excel, preparing reports, and supporting service marketing activities. This experience strengthened skills in customer service, communication, administration, data analysis, problem solving, and teamwork.",
+    image: "/images/certificates/internship-pdam.png",
+    category: "Internship",
   },
   {
-    title: "Visiting Lecture UNIMY",
-    issuer: "UNIMY",
-    date: "14 June 2025",
-    category: "Academic",
-    image: "/images/certificates/unimy.jpeg",
-  },
-  {
-    title: "Communication Bootcamp",
-    issuer: "Training & Development",
-    date: "8 August 2025",
-    category: "Training",
-    image: "/images/certificates/bootcamp.jpeg",
+    title: "Store Sales Assistant Competency Certificate",
+    issuer: "Badan Nasional Sertifikasi Profesi (BNSP)",
+    date: "June 2022 – June 2025",
+    description:
+      "Professional competency certification in Store Sales Assistant.",
+    image: "/images/certificates/store-sales-assistant.png",
+    category: "Professional Certification",
   },
 ];
 
 export async function generateMetadata() {
-  const title = "Certificates";
-  const description =
-    "Professional certifications, technical qualifications, and learning achievements.";
-
   return Meta.generate({
-    title,
-    description,
-    baseURL,
+    title: `Certificates – ${person.name}`,
+    description: `Professional certifications and achievements by ${person.name}`,
+    baseURL: baseURL,
     path: "/certificates",
   });
 }
 
 export default function Certificates() {
   return (
-    <Column maxWidth="m">
+    <Column maxWidth="m" gap="xl">
       <Schema
         as="webPage"
         baseURL={baseURL}
-        title="Certificates"
-        description="Professional certifications and achievements."
+        title={`Certificates – ${person.name}`}
+        description={`Professional certifications and achievements by ${person.name}`}
         path="/certificates"
+        image={`/api/og/generate?title=${encodeURIComponent(
+          `Certificates – ${person.name}`
+        )}`}
         author={{
           name: person.name,
-          url: `${baseURL}/certificates`,
-          image: `${baseURL}${person.avatar}`,
+          url: baseURL,
+          image: `${baseURL}/images/avatar.jpg`,
         }}
       />
 
-      <Column fillWidth gap="m" marginBottom="40">
+      <Column fillWidth gap="m">
         <Heading variant="display-strong-xl">
           Certificates
         </Heading>
         <Text variant="body-default-l" onBackground="neutral-weak">
-          Professional certifications, technical qualifications, and
-          learning achievements that support my experience in IT and
-          digital operations.
+          Professional certifications, language proficiency, and
+          competency achievements.
         </Text>
       </Column>
 
-      <Column fillWidth gap="32">
+      <Column fillWidth gap="xl">
         {certificates.map((certificate, index) => (
-          <Column key={index} fillWidth gap="m">
-            <Row fillWidth horizontal="between" vertical="center">
-              <Column flex={1} gap="4">
-                <Heading as="h2" variant="heading-strong-l">
-                  {certificate.title}
-                </Heading>
-                <Text variant="body-default-s" onBackground="neutral-weak">
-                  {certificate.issuer} · {certificate.date}
-                </Text>
-              </Column>
-              <Tag>{certificate.category}</Tag>
-            </Row>
+          <Column key={certificate.title} fillWidth gap="m">
+            <Media
+              src={certificate.image}
+              alt={certificate.title}
+              aspectRatio="16 / 9"
+              enlarge
+            />
 
-            <Row
-              fillWidth
-              border="neutral-medium"
-              radius="m"
-              overflow="hidden"
-            >
-              <Media
-                src={certificate.image}
-                alt={`${certificate.title} certificate`}
-                aspectRatio="1,45 / 1"
-                width="100%"
-                enlarge
-              />
-            </Row>
+            <Column fillWidth gap="xs">
+              <Row
+                fillWidth
+                horizontal="between"
+                vertical="center"
+                wrap
+                gap="8"
+              >
+                <Tag label={certificate.category} />
+                <Text
+                  variant="body-default-s"
+                  onBackground="neutral-weak"
+                >
+                  {String(index + 1).padStart(2, "0")}
+                </Text>
+              </Row>
+
+              <Heading variant="heading-strong-l">
+                {certificate.title}
+              </Heading>
+
+              <Text variant="body-default-m">
+                {certificate.issuer}
+              </Text>
+
+              <Text
+                variant="body-default-s"
+                onBackground="neutral-weak"
+              >
+                {certificate.date}
+              </Text>
+
+              <Text
+                variant="body-default-m"
+                onBackground="neutral-weak"
+              >
+                {certificate.description}
+              </Text>
+            </Column>
           </Column>
         ))}
       </Column>

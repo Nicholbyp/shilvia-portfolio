@@ -56,12 +56,12 @@ export default function Home() {
           <div className={styles.marquee} aria-hidden="true">
             <div className={styles.marqueeTrack}>
               <div className={styles.marqueeGroup}>
-                <span>NICHO BAYU PRADITYA — </span>
-                <span>NICHO BAYU PRADITYA — </span>
+                <span>SHILVIA PUTRIYANI — </span>
+                <span>SHILVIA PUTRIYANI — </span>
               </div>
               <div className={styles.marqueeGroup}>
-                <span>NICHO BAYU PRADITYA — </span>
-                <span>NICHO BAYU PRADITYA — </span>
+                <span>SHILVIA PUTRIYANI — </span>
+                <span>SHILVIA PUTRIYANI — </span>
               </div>
             </div>
           </div>
@@ -69,8 +69,8 @@ export default function Home() {
           {/* Graduation portrait */}
           <div className={styles.portrait}>
             <Image
-              src="/images/fotoku.png"
-              alt="Nicho Bayu Praditya graduation portrait"
+              src="/images/SAYANGKU.png"
+              alt="Shilvia Putriyani graduation portrait"
               width={900}
               height={1100}
               priority
@@ -81,14 +81,14 @@ export default function Home() {
 
         {/* INTRODUCTION */}
         <div className={styles.introduction}>
-          <h1>Hi, I'm Nicho.</h1>
+          <h1>Hi, I'm Shilvia.</h1>
 
           <div className={styles.roles}>
             <span>CUSTOMER SERVICE</span>
             <span className={styles.dot}>·</span>
-            <span>IT SUPPORT</span>
+            <span>BUSINESS OPERATIONS</span>
             <span className={styles.dot}>·</span>
-            <span>DIGITAL OPERATIONS</span>
+            <span>ADMINISTRATION</span>
           </div>
 
           <Text
@@ -96,10 +96,7 @@ export default function Home() {
             onBackground="neutral-weak"
             wrap="balance"
           >
-            An Informatics Engineering graduate who enjoys exploring technology,
-            solving problems, assisting people, and creating positive service
-            experiences. Interested in IT support, customer service, hospitality,
-            and digital operations. Always curious, always learning.
+            A final-year Management student at STIE Surakarta with experience in customer service, call center operations, administration, and sales. Experienced in handling customer complaints, managing daily service reports, processing transactions, and maintaining operational records. Detail-oriented, adaptable, and passionate about delivering positive customer experiences.
           </Text>
 
           {/* ACTION BUTTONS */}

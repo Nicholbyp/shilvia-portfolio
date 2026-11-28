@@ -48,6 +48,14 @@ export default function About() {
       items: about.studies.institutions.map((institution) => institution.name),
     },
     {
+  title: "Organization & Leadership Experience",
+  display: true,
+  items: [
+    "Management Student Association",
+    "Student Council (OSIS)",
+  ],
+},
+    {
       title: about.technical.title,
       display: about.technical.display,
       items: about.technical.skills.map((skill) => skill.title),
@@ -103,7 +111,7 @@ export default function About() {
 
             <Row gap="8" vertical="center">
               <Icon onBackground="accent-weak" name="home" />
-              Sukoharjo, Indonesia
+              Surakarta, Indonesia
             </Row>
 
             {person.languages && person.languages.length > 0 && (
@@ -213,7 +221,6 @@ export default function About() {
   size="s"
   weight="default"
   variant="secondary"
-  style={{ transform: "translateY(5px)" }}
 />
     </Row>
 )}
@@ -323,7 +330,51 @@ export default function About() {
               </Column>
             </>
           )}
+{/* ORGANIZATION & LEADERSHIP EXPERIENCE */}
+<Column fillWidth gap="m" marginBottom="40">
+  <Heading
+    as="h2"
+    id="Organization & Leadership Experience"
+    variant="display-strong-s"
+    marginBottom="m"
+  >
+    Organization & Leadership Experience
+  </Heading>
 
+  <Column fillWidth gap="l">
+    <Column fillWidth gap="4">
+      <Row fillWidth horizontal="between" vertical="end" wrap>
+        <Text variant="heading-strong-l">
+          Management Student Association
+        </Text>
+
+        <Text variant="heading-default-xs" onBackground="neutral-weak">
+          Sep 2024 – Present
+        </Text>
+      </Row>
+
+      <Text variant="body-default-s" onBackground="brand-weak">
+        Active Member · Himpunan Mahasiswa Jurusan Manajemen
+      </Text>
+    </Column>
+
+    <Column fillWidth gap="4">
+      <Row fillWidth horizontal="between" vertical="end" wrap>
+        <Text variant="heading-strong-l">
+          Student Council (OSIS)
+        </Text>
+
+        <Text variant="heading-default-xs" onBackground="neutral-weak">
+          Jun 2019 – Jul 2020
+        </Text>
+      </Row>
+
+      <Text variant="body-default-s" onBackground="brand-weak">
+        Secretary · OSIS SMK
+      </Text>
+    </Column>
+  </Column>
+</Column>
           {/* TECHNICAL SKILLS */}
           {about.technical.display && (
             <>

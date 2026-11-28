@@ -2,12 +2,12 @@ import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/
 import { Line, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Nicho",
-  lastName: "Bayu Praditya",
-  name: `Nicho Bayu Praditya`,
-  role: "IT & Digital Operations",
-  avatar: "/images/formal.jpg",
-  email: "nichobayu744@gmail.com",
+  firstName: "Shilvia",
+  lastName: "Putriyani",
+  name: `Shilvia Putriyani`,
+  role: "Customer Service · Business Operations · Administration",
+  avatar: "/images/sayangku.jpeg",
+  email: "shilviaputriyani06@gmail.com",
   location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
   languages: ["Bahasa Indonesia", "English"], // optional: Leave the array empty if you don't want to display languages
   locale: "en", // BCP 47 language tag for the HTML lang attribute, e.g., 'en', 'ja', 'zh-TW'
@@ -23,7 +23,7 @@ const certificates = {
 const newsletter: Newsletter = {
   display: false,
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
-  description: <>My weekly newsletter about creativity and engineering</>,
+  description: <>Updates about customer service, business operations, and administration.</>,
 };
 
 const social: Social = [
@@ -33,25 +33,25 @@ const social: Social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/Nicholbyp",
+    link: "https://github.com/shilviapy",
     essential: true,
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/in/nichobayu",
+    link: "https://www.linkedin.com/in/shilvia-putriyani-4a0b56379/",
     essential: true,
   },
   {
     name: "Instagram",
     icon: "instagram",
-    link: "https://www.instagram.com/nichollzn/",
+    link: "https://www.instagram.com/shilviapy/",
     essential: false,
   },
   {
     name: "Threads",
     icon: "threads",
-    link: "https://www.threads.com/@nikolltine",
+    link: "https://www.threads.com/@shilviapy",
     essential: true,
   },
   {
@@ -67,8 +67,8 @@ const home: Home = {
   image: "/images/og/home.jpg",
   label: "Home",
   title: `${person.name}'s Portfolio`,
-  description: `Portfolio of ${person.name} - IT Support, Customer Service, and Digital Operations`,
-  headline: <>Technology, Support & Digital Solutions</>,
+  description: `Portfolio of ${person.name} - Administration, Customer Service, and Business Operations`,
+  headline: <>Organization, Service & Business Operations</>,
   featured: {
     display: false,
     title: <>Selected Projects</>,
@@ -76,11 +76,10 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm {person.firstName} {person.lastName}, an Informatics Engineering
-      graduate based in Sukoharjo, Central Java, Indonesia.
-      With experience in IT support, customer service, and digital operations,
-      I enjoy solving problems, helping people, and using technology
-      to create practical solutions.
+      I'm {person.firstName} {person.lastName}, a Management student
+      based in Surakarta, Central Java, Indonesia.
+      With experience in customer service, business operations, and administration, I enjoy organizing information,
+      supporting daily activities, and creating positive service experiences.
     </>
   ),
 };
@@ -89,7 +88,7 @@ const about: About = {
   path: "/about",
   label: "About",
   title: `About – ${person.name}`,
-  description: `Meet ${person.name}, an Informatics Engineering graduate based in Sukoharjo, Central Java, Indonesia.`,
+  description: `Meet ${person.name}, a Management student at STIE Surakarta with experience in customer service, business operations, and administration.`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -102,514 +101,212 @@ const about: About = {
   link: `mailto:${person.email}`,
 },
   intro: {
-    display: true,
-    title: "Introduction",
-    description: (
-      <>
-         I'm {person.firstName}, an Informatics Engineering graduate
-    with an interest in IT Support, Customer Service, and Digital
-    Operations. I enjoy solving technical problems, supporting
-    people, and building practical technology solutions.
-      </>
-    ),
-  },
+  display: true,
+  title: "Introduction",
+  description: (
+    <>
+      I'm {person.firstName}, a Management student with experience
+      in customer service, business operations, and administration. I enjoy managing information, preparing reports,
+      organizing daily tasks, and supporting efficient workflows.
+    </>
+  ),
+},
   work: {
     display: true, // set to false to hide this section
     title: "Work Experience",
     experiences: [
       {
-        company: "PDAM Toya Wening (PDAM Surakarta)",
-        timeframe: "Aug 2025 - Dec 2025",
-        role: "IT & IoT Support Intern",
-        achievements: [
-          <>
-             Assisted in developing and implementing an IoT-based water pressure
-        monitoring system using ESP32 and water pressure sensors.
-          </>,
-          <>
-             Supported the installation and configuration of IoT devices at more
-        than 10 monitoring points.
-          </>,
-          <>Assisted with real-time monitoring dashboards, database integration,
-                  device troubleshooting, and sensor calibration.
-          </>
-
-        ],
-        images: [
-  {
-    src: "/images/projects/project-01/cover-01.jpeg",
-    alt: "IoT device manufacturing briefing",
-    width: 16,
-    height: 9,
+         company: "PDAM Toya Wening (PDAM Surakarta)",
+    timeframe: "Feb 2026 - Jul 2026",
+    role: "Call Center / Customer Service Intern",
+    achievements: [
+      <>
+        Assisted customers by handling inquiries, complaints, and service-related
+        requests through customer service channels.
+      </>,
+      <>
+        Recorded and managed customer complaint reports to support follow-up
+        and service resolution.
+      </>,
+      <>
+        Communicated service information clearly and helped ensure customer
+        concerns were handled appropriately.
+      </>,
+    ],
+    images: [],
   },
   {
-    src: "/images/projects/project-01/alatbuat.jpeg",
-    alt: "working on IoT device monitoring",
-    width: 16,
-    height: 9,
+    company: "Waroeng Kuota",
+    timeframe: "Dec 2023 - Feb 2026",
+    role: "Counter Staff / Sales Administration",
+    achievements: [
+      <>
+        Assisted customers with product inquiries, purchases, and
+        information about available services.
+      </>,
+      <>
+        Supported sales administration, transaction recording, and
+        daily counter operations.
+      </>,
+      <>
+        Helped maintain product information and provide friendly
+        customer service.
+      </>,
+    ],
+    images: [],
   },
   {
-    src: "/images/projects/project-01/pdamfoto.jpeg",
-    alt: "Installation of IoT monitoring device",
-    width: 16,
-    height: 9,
-    },
+    company: "J.CO Donuts & Coffee",
+    timeframe: "Aug 2022 - Sep 2023",
+    role: "Cashier",
+    achievements: [
+      <>
+        Handled customer transactions and cashier operations accurately.
+      </>,
+      <>
+        Assisted customers with orders and provided information about
+        available products.
+      </>,
+      <>
+        Supported daily store operations and maintained a positive
+        customer experience.
+      </>,
+    ],
+    images: [],
+  },
   {
-    src: "/images/projects/project-01/webpdam.png",
-    alt: "Installation of IoT monitoring device",
-    width: 16,
-    height: 9,
+    company: "Transmart Solo",
+    timeframe: "Jul 2021 - Dec 2021",
+    role: "Cashier Intern",
+    achievements: [
+      <>
+        Assisted with cashier operations and customer transactions.
+      </>,
+      <>
+        Helped customers during the checkout process and supported
+        daily store activities.
+      </>,
+      <>
+        Learned basic retail service procedures, transaction handling,
+        and customer communication.
+      </>,
+    ],
+    images: [],
   },
 ],
-      },
-      {
-        company: "Kacar Kucur",
-        timeframe: "Jul 2024 - Dec 2024",
-        role: "Customer Service & Food Service Crew",
-        achievements: [
-          <>
-            Assisted customers throughout the ordering process, from menu
-        selection to serving orders at their tables.
-          </>,
-          <>
-             Provided friendly customer service and helped ensure a positive
-        customer experience.
-          </>,
-          <> Supported promotional activities and daily restaurant operations.
-          </>
-        ],
-        images: [],
-          },
-  {
-    company: "Private Property Management",
-    timeframe: "Mar 2024 - Jun 2024",
-    role: "Administrative Assistant",
-    achievements: [
-      <>
-        Assisted with daily administrative activities, including recording
-        income and expenses.
-      </>,
-      <>
-        Helped manage tenant check-in and check-out processes and maintain
-        tenant records.
-      </>,
-      <>
-        Supported daily property operations and cleanliness management.
-      </>,
-    ],
-    images: [],
+
   },
-  {
-    company: "Kembang Kuning",
-    timeframe: "Jun 2023 - Jan 2024",
-    role: "Cashier & Store Assistant",
-    achievements: [
-      <>
-        Assisted customers with product inquiries and purchasing decisions
-        for household furniture and hobby-related products.
+ studies: {
+  display: true,
+  title: "Education",
+  institutions: [
+    {
+      name: "STIE Surakarta",
+      description: <>
+        Bachelor's Degree in Management (S1 Manajemen).
+        Currently pursuing studies, 2023 - Present.
       </>,
-      <>
-        Handled cashier activities and supported daily store operations.
+    },
+    {
+      name: "SMK Negeri 6 Surakarta",
+      description: <>
+        Vocational High School education with a focus on
+        Online Business and Marketing (Bisnis Daring dan Pemasaran),
+        2019 - 2022.
       </>,
-      <>
-        Helped maintain product organization and customer service quality.
-      </>,
-    ],
-    images: [],
-  },
-  {
-    company: "Andromeda Komputer",
-    timeframe: "Mar 2021 - Aug 2021",
-    role: "IT Support Intern",
-    achievements: [
-      <>
-        Assisted with computer and laptop troubleshooting, software
-        installation, operating system reinstallation, and printer servicing.
-      </>,
-      <>
-        Supported basic networking tasks, including Wi-Fi installation
-        and configuration.
-      </>,
-      <>
-        Participated in computer maintenance and servicing activities
-        for customers and institutional clients.
-      </>,
-    ],
-    images: [],
-  },
-    ],
-  },
-  studies: {
-    display: true, // set to false to hide this section
-    title: "Education",
-    institutions: [
-      {
-        name: "Universitas Duta Bangsa Surakarta",
-        description: <>Bachelor's Degree in Informatics Engineering (S1 Teknik Informatika).
-        Graduated in 2026 with a GPA of 3.59.</>,
-      },
-      {
-        name: "SMK Muhammadiyah 1 Sukoharjo",
-        description: <>Vocational High School education with a focus on Computer and
-        Network Engineering (Teknik Komputer dan Jaringan).</>,
-      },
-    ],
-  },
+    },
+  ],
+},
   
   technical: {
-    display: true, // set to false to hide this section
-    title: "Skills & Expertise",
-    skills: [
-      {
-        title: "Customer Support & Communication",
-        description: <>   Experienced in customer-facing activities, assisting customers,
-        handling inquiries, providing information, and supporting
-        day-to-day service operations.</>,
-        tags: [
-          {
-            name: "Customer Service",
-            icon: "person",
-             },
-        {
-          name: "Communication",
-          icon: "email",
-           },
-        {
-          name: "Problem Solving",
-          icon: "grid",
-        },
-        {
-          name: "Customer Handling",
-          icon: "person",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/resto.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/pukis1.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cspdam.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/wapdam.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/aduan.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/sd.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/mic.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-      {
-        title: "IT Support & Troubleshooting",
-        description: <>Familiar with computer troubleshooting, software installation,
-        operating system configuration, printer maintenance, and
-        basic computer networking..</>,
-        tags: [
-          {
-            name: "IT Support",
-            icon: "grid",
-          },
-          {
-            name: "Troubleshooting",
-            icon: "grid",
-          },
-          {
-            name: "Networking",
-            icon: "globe",
-             },
-        {
-          name: "Windows",
-          icon: "grid",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/lan.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-            },
-            {
-            src: "/images/projects/project-01/menek.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-            },
-             {
-            src: "/images/projects/project-01/krgg.jpeg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-            },
-        ],
-      },
-      {
-        title: "IoT & Embedded Systems",
-        description: <>Experienced in developing IoT-based prototypes and monitoring
-        systems using ESP32, Arduino IDE, sensors, and Firebase.</>,
-        tags: [
-          {
-            name: "ESP32",
-            icon: "grid",
-          },
-          {
-            name: "Arduino IDE",
-            icon: "grid",
-          },
-          {
-            name: "Firebase",
-            icon: "grid",
-             },
-        {
-          name: "Internet of things",
-          icon: "globe",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/wkiot.jpeg",
-            alt: "Alat IoT Absensi Toko Waroeng Kuota Berbasis ESP32",
-            width: 16,
-            height: 9,
-            },
-            {
-            src: "/images/projects/project-01/wk.jpeg",
-            alt: "Output (Layar LCD I2C) Alat IoT Absensi Toko Waroeng Kuota Berbasis ESP32",
-            width: 16,
-            height: 9,
-            },
-            {
-            src: "/images/projects/project-01/pm25.jpeg",
-            alt: "Alat Monitoring (PM2.5), Suhu, dan Kelembapan, Kualitas Udara Berbasis IoT",
-            width: 16,
-            height: 9,
-            },
-            {
-            src: "/images/projects/project-01/pdamm.jpeg",
-            alt: " Alat Monitoring Water Pressure PDAM Surakarta",
-            width: 16,
-            height: 9,
-            },
-            {
-            src: "/images/projects/project-01/pm25rangkai.jpeg",
-            alt: "Perangkaian Alat Monitoring",
-            width: 16,
-            height: 9,
-            },
-            {
-            src: "/images/projects/project-01/keamananfinger.jpeg",
-            alt: "Sistem Keamanan Fingerprint Berbasis IoT dengan Prototype Tamiya",
-            width: 16,
-            height: 9,
-            },
-            
-        ],
-      },
-      {
-        title: "Web Development",
-        description: <>Familiar with building web interfaces, developing basic web
-        applications, and integrating databases for information systems.</>,
-        tags: [
-          {
-            name: "HTML",
-            icon: "grid",
-          },
-          {
-            name: "CSS",
-            icon: "grid",
-          },
-          {
-            name: "Next.Js",
-            icon: "grid",
-          },
-          {
-            name: "JavaScript",
-            icon: "javascript",
-             },
-        {
-          name: "PHP",
-          icon: "grid",
-            },
-        {
-          name: "MySQL",
-          icon: "grid",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/nichvap.png",
-            alt: "Project Web Penjualan vape Menggunakan Next,Js",
-            width: 16,
-            height: 9,
-            },
-             {
-            src: "/images/projects/project-01/webkkn.png",
-            alt: "Project Web Desa untuk KKN menggunakan Next.Js",
-            width: 16,
-            height: 9,
-            },
-             {
-            src: "/images/projects/project-01/webkkn1.png",
-            alt: "Tampilan Web Desa untuk KKN menggunakan Next.Js",
-            width: 16,
-            height: 9,
-            },
-             {
-            src: "/images/projects/project-01/webwk.jpeg",
-            alt: "Web Absensi dan Monitoring Kehadiran di Waroeng Kuota ",
-            width: 16,
-            height: 9,
-            },
-             {
-            src: "/images/projects/project-01/mancink.png",
-            alt: "Project Web Game Mancing",
-            width: 16,
-            height: 9,
-            }, 
-             {
-            src: "/images/projects/project-01/porto.png",
-            alt: "Project Web Portofolio Menggunakan Next.Js",
-            width: 16,
-            height: 9,
-            }, 
-        ],
-      },
-      {
-        title: "Digital Tools & Content Creation",
-        description: <>  Able to create visual content, edit videos, prepare presentations,
-        and design basic user interfaces for digital projects.</>,
-        tags: [
-          {
-            name: "CapCut",
-            icon: "grid",
-          },
-          {
-            name: "Canva",
-            icon: "grid",
-          },
-          {
-            name: "Figma",
-            icon: "figma",
-             },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/faster.png",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-            },
-            {
-            src: "/images/projects/project-01/umkm.png",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-            },
-             {
-            src: "/images/projects/project-01/canva.png",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-            },
-             {
-            src: "/images/projects/project-01/poster.png",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-            },
-        ],
-      },
-      {
-        title: "Administration & Digital Operations",
-        description: <>  Familiar with administrative tasks, data recording, documentation,
-        digital tools, and supporting daily operational activities.</>,
-        tags: [
-          {
-            name: "Administration",
-            icon: "grid",
-          },
-          {
-            name: "Data Management",
-            icon: "grid",
-          },
-          {
-            name: "Documentation",
-            icon: "grid",
-             },
-        {
-          name: "Digital Operations",
-          icon: "grid",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/kos.png",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-           {
-            src: "/images/projects/project-01/kembangk.png",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-    ],
-  },
-};
+  display: true,
+  title: "Skills & Expertise",
+  skills: [
+    {
+      title: "Customer Service & Communication",
+      description: <>
+        Experienced in assisting customers, handling inquiries and complaints,
+        providing product information, and maintaining positive customer relationships.
+      </>,
+      tags: [
+        { name: "Customer Service", icon: "person" },
+        { name: "Customer Handling", icon: "person" },
+        { name: "Complaint Handling", icon: "email" },
+        { name: "Communication", icon: "email" },
+      ],
+      images: [],
+    },
+    {
+      title: "Administration & Data Management",
+      description: <>
+        Familiar with administrative tasks, data recording, report preparation,
+        document organization, and supporting daily office activities.
+      </>,
+      tags: [
+        { name: "Administration", icon: "grid" },
+        { name: "Data Entry", icon: "grid" },
+        { name: "Data Recapitulation", icon: "grid" },
+        { name: "Documentation", icon: "grid" },
+      ],
+      images: [],
+    },
+    {
+      title: "Business Operations & Sales Administration",
+      description: <>
+        Experienced in supporting counter operations, sales administration,
+        product information, transaction recording, and daily business activities.
+      </>,
+      tags: [
+        { name: "Business Operations", icon: "grid" },
+        { name: "Sales Administration", icon: "grid" },
+        { name: "Product Information", icon: "grid" },
+        { name: "Transaction Recording", icon: "grid" },
+      ],
+      images: [],
+    },
+    {
+      title: "Cashier & Retail Operations",
+      description: <>
+        Familiar with cashier operations, customer transactions, order handling,
+        and supporting smooth retail and food service activities.
+      </>,
+      tags: [
+        { name: "Cashier Operations", icon: "grid" },
+        { name: "POS Transactions", icon: "grid" },
+        { name: "Retail Service", icon: "grid" },
+        { name: "Customer Service", icon: "person" },
+      ],
+      images: [],
+    },
+    {
+      title: "Office & Digital Tools",
+      description: <>
+        Familiar with using office productivity tools to support document
+        preparation, data management, and administrative tasks.
+      </>,
+      tags: [
+        { name: "Microsoft Word", icon: "grid" },
+        { name: "Microsoft Excel", icon: "grid" },
+        { name: "Google Sheets", icon: "grid" },
+        { name: "Microsoft Office", icon: "grid" },
+      ],
+      images: [],
+    },
+  ],
+},
+          }
 const blog: Blog = {
   path: "/blog",
   label: "Blog",
-  title: "Writing about design and tech...",
-  description: `Read what ${person.name} has been up to recently`,
-  // Create new blog posts by adding a new .mdx file to app/blog/posts
-  // All posts will be listed on the /blog route
+  title: "Insights on Customer Service & Business Operations",
+  description: `Articles and insights by ${person.name} about customer service, administration, and business operations.`,
 };
 
 const work: Work = {
   path: "/work",
   label: "Work",
-  title: `Projects – ${person.name}`,
-  description: `Design and dev projects by ${person.name}`,
-  // Create new project pages by adding a new .mdx file to app/blog/posts
-  // All projects will be listed on the /home and /work routes
+  title: `Work & Activities – ${person.name}`,
+  description: `Professional experience and selected activities by ${person.name}.`,
 };
 
 const gallery: Gallery = {
