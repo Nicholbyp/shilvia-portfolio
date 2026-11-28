@@ -6,7 +6,7 @@ const person: Person = {
   lastName: "Putriyani",
   name: `Shilvia Putriyani`,
   role: "Customer Service · Business Operations · Administration",
-  avatar: "/images/sayangku.jpeg",
+  avatar: "/images/formal.jpeg",
   email: "shilviaputriyani06@gmail.com",
   location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
   languages: ["Bahasa Indonesia", "English"], // optional: Leave the array empty if you don't want to display languages
