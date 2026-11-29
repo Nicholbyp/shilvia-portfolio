@@ -19,7 +19,7 @@ const certificates = [
   date: "28 November 2026",
   description:
     "English proficiency assessment covering listening comprehension, structure and written expression, and reading comprehension.",
-  image: "/images/certificates/toefl-certificate.png",
+  image: "/images/certificates/toefl3.png",
   category: "Language Certification",
 },
   {

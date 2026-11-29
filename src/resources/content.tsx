@@ -247,7 +247,7 @@ const about: About = {
   title: "Education",
   institutions: [
     {
-      name: "STIE Surakarta",
+      name: "Sekolah Tinggi Ilmu Ekonomi Surakarta",
       description: <>
         Bachelor's Degree in Management (S1 Manajemen).
         Currently pursuing studies, 2023 - Present.

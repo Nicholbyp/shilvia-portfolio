@@ -96,7 +96,7 @@ export default function Home() {
             onBackground="neutral-weak"
             wrap="balance"
           >
-            A final-year Management student at STIE Surakarta with experience in customer service, call center operations, administration, and sales. Experienced in handling customer complaints, managing daily service reports, processing transactions, and maintaining operational records. Detail-oriented, adaptable, and passionate about delivering positive customer experiences.
+            A final-year Management student at Sekolah Tinggi Ilmu Ekonomi Surakarta with experience in customer service, call center operations, administration, and sales. Experienced in handling customer complaints, managing daily service reports, processing transactions, and maintaining operational records. Detail-oriented, adaptable, and passionate about delivering positive customer experiences.
           </Text>
 
           {/* ACTION BUTTONS */}
