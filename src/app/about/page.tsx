@@ -2,11 +2,11 @@
 import {
   Avatar,
   Button,
+  Carousel,
   Column,
   Heading,
   Icon,
   IconButton,
-  Media,
   Tag,
   Text,
   Meta,
@@ -48,13 +48,10 @@ export default function About() {
       items: about.studies.institutions.map((institution) => institution.name),
     },
     {
-  title: "Organization & Leadership Experience",
-  display: true,
-  items: [
-    "Management Student Association",
-    "Student Council (OSIS)",
-  ],
-},
+      title: "Organization & Leadership Experience",
+      display: true,
+      items: ["Management Student Association", "Student Council (OSIS)"],
+    },
     {
       title: about.technical.title,
       display: about.technical.display,
@@ -173,62 +170,65 @@ export default function About() {
               {person.role}
             </Text>
 
-            
-{social.length > 0 && (
-  <Row
-    className={styles.blockAlign}
-    paddingTop="20"
-    paddingBottom="8"
-    gap="8"
-    wrap
-    horizontal="center"
-    fitWidth
-    data-border="rounded"
-  >
-    {social
-      .filter((item) => item.essential)
-      .map(
-        (item) =>
-          item.link && (
-            <React.Fragment key={item.name}>
-              <Row s={{ hide: true }}>
+            {social.length > 0 && (
+              <Row
+                className={styles.blockAlign}
+                paddingTop="20"
+                paddingBottom="8"
+                gap="8"
+                wrap
+                horizontal="center"
+                fitWidth
+                data-border="rounded"
+              >
+                {social
+                  .filter((item) => item.essential)
+                  .map(
+                    (item) =>
+                      item.link && (
+                        <React.Fragment key={item.name}>
+                          <Row s={{ hide: true }}>
+                            <Button
+                              href={item.link}
+                              prefixIcon={item.icon}
+                              label={item.name}
+                              size="s"
+                              weight="default"
+                              variant="secondary"
+                            />
+                          </Row>
+
+                          <Row hide s={{ hide: false }}>
+                            <IconButton
+                              size="l"
+                              href={item.link}
+                              icon={item.icon}
+                              variant="secondary"
+                              aria-label={item.name}
+                            />
+                          </Row>
+                        </React.Fragment>
+                      ),
+                  )}
+
                 <Button
-                  href={item.link}
-                  prefixIcon={item.icon}
-                  label={item.name}
+                  href="/cv.pdf"
+                  label="Download CV"
                   size="s"
                   weight="default"
                   variant="secondary"
                 />
               </Row>
-
-              <Row hide s={{ hide: false }}>
-                <IconButton
-                  size="l"
-                  href={item.link}
-                  icon={item.icon}
-                  variant="secondary"
-                  aria-label={item.name}
-                />
-              </Row>
-            </React.Fragment>
-          ),
-      )}
-
-    <Button
-  href="/cv.pdf"
-  label="Download CV"
-  size="s"
-  weight="default"
-  variant="secondary"
-/>
-    </Row>
-)}
-
+            )}
           </Column>
 
           {about.intro.display && (
-            <Column textVariant="body-default-l" fillWidth gap="m" marginBottom="xl">
+            <Column
+              textVariant="body-default-l"
+              fillWidth
+              gap="m"
+              marginBottom="xl"
+            >
               {about.intro.description}
             </Column>
           )}
@@ -247,18 +247,33 @@ export default function About() {
 
               <Column fillWidth gap="l" marginBottom="40">
                 {about.work.experiences.map((experience, index) => (
-                  <Column key={`${experience.company}-${experience.role}-${index}`} fillWidth>
-                    <Row fillWidth horizontal="between" vertical="end" marginBottom="4">
+                  <Column
+                    key={`${experience.company}-${experience.role}-${index}`}
+                    fillWidth
+                  >
+                    <Row
+                      fillWidth
+                      horizontal="between"
+                      vertical="end"
+                      marginBottom="4"
+                    >
                       <Text id={experience.company} variant="heading-strong-l">
                         {experience.company}
                       </Text>
 
-                      <Text variant="heading-default-xs" onBackground="neutral-weak">
+                      <Text
+                        variant="heading-default-xs"
+                        onBackground="neutral-weak"
+                      >
                         {experience.timeframe}
                       </Text>
                     </Row>
 
-                    <Text variant="body-default-s" onBackground="brand-weak" marginBottom="m">
+                    <Text
+                      variant="body-default-s"
+                      onBackground="brand-weak"
+                      marginBottom="m"
+                    >
                       {experience.role}
                     </Text>
 
@@ -277,25 +292,19 @@ export default function About() {
                     </Column>
 
                     {experience.images && experience.images.length > 0 && (
-                      <Row fillWidth paddingTop="m" paddingLeft="40" gap="12" wrap>
-                        {experience.images.map((image, index) => (
-                          <Row
-                            key={index}
-                            border="neutral-medium"
-                            radius="m"
-                            minWidth={image.width}
-                            height={image.height}
-                          >
-                            <Media
-                              enlarge
-                              radius="m"
-                              sizes={image.width.toString()}
-                              alt={image.alt}
-                              src={image.src}
-                            />
-                          </Row>
-                        ))}
-                      </Row>
+                      <Column fillWidth paddingTop="m">
+                        <Carousel
+                          className={styles.glassCarousel}
+                          controls
+                          indicator={false}
+                          sizes="(max-width: 960px) 100vw, 960px"
+                          aspectRatio="16 / 9"
+                          items={experience.images.map((image) => ({
+                            slide: image.src,
+                            alt: image.alt,
+                          }))}
+                        />
+                      </Column>
                     )}
                   </Column>
                 ))}
@@ -317,12 +326,19 @@ export default function About() {
 
               <Column fillWidth gap="l" marginBottom="40">
                 {about.studies.institutions.map((institution, index) => (
-                  <Column key={`${institution.name}-${index}`} fillWidth gap="4">
+                  <Column
+                    key={`${institution.name}-${index}`}
+                    fillWidth
+                    gap="4"
+                  >
                     <Text id={institution.name} variant="heading-strong-l">
                       {institution.name}
                     </Text>
 
-                    <Text variant="heading-default-xs" onBackground="neutral-weak">
+                    <Text
+                      variant="heading-default-xs"
+                      onBackground="neutral-weak"
+                    >
                       {institution.description}
                     </Text>
                   </Column>
@@ -330,51 +346,59 @@ export default function About() {
               </Column>
             </>
           )}
-{/* ORGANIZATION & LEADERSHIP EXPERIENCE */}
-<Column fillWidth gap="m" marginBottom="40">
-  <Heading
-    as="h2"
-    id="Organization & Leadership Experience"
-    variant="display-strong-s"
-    marginBottom="m"
-  >
-    Organization & Leadership Experience
-  </Heading>
 
-  <Column fillWidth gap="l">
-    <Column fillWidth gap="4">
-      <Row fillWidth horizontal="between" vertical="end" wrap>
-        <Text variant="heading-strong-l">
-          Management Student Association
-        </Text>
+          {/* ORGANIZATION & LEADERSHIP EXPERIENCE */}
+          <Column fillWidth gap="m" marginBottom="40">
+            <Heading
+              as="h2"
+              id="Organization & Leadership Experience"
+              variant="display-strong-s"
+              marginBottom="m"
+            >
+              Organization & Leadership Experience
+            </Heading>
 
-        <Text variant="heading-default-xs" onBackground="neutral-weak">
-          Sep 2024 – Present
-        </Text>
-      </Row>
+            <Column fillWidth gap="l">
+              <Column fillWidth gap="4">
+                <Row fillWidth horizontal="between" vertical="end" wrap>
+                  <Text variant="heading-strong-l">
+                    Management Student Association
+                  </Text>
 
-      <Text variant="body-default-s" onBackground="brand-weak">
-        Active Member · Himpunan Mahasiswa Jurusan Manajemen
-      </Text>
-    </Column>
+                  <Text
+                    variant="heading-default-xs"
+                    onBackground="neutral-weak"
+                  >
+                    Sep 2024 – Present
+                  </Text>
+                </Row>
 
-    <Column fillWidth gap="4">
-      <Row fillWidth horizontal="between" vertical="end" wrap>
-        <Text variant="heading-strong-l">
-          Student Council (OSIS)
-        </Text>
+                <Text variant="body-default-s" onBackground="brand-weak">
+                  Active Member · Himpunan Mahasiswa Jurusan Manajemen
+                </Text>
+              </Column>
 
-        <Text variant="heading-default-xs" onBackground="neutral-weak">
-          Jun 2019 – Jul 2020
-        </Text>
-      </Row>
+              <Column fillWidth gap="4">
+                <Row fillWidth horizontal="between" vertical="end" wrap>
+                  <Text variant="heading-strong-l">
+                    Student Council (OSIS)
+                  </Text>
 
-      <Text variant="body-default-s" onBackground="brand-weak">
-        Secretary · OSIS SMK
-      </Text>
-    </Column>
-  </Column>
-</Column>
+                  <Text
+                    variant="heading-default-xs"
+                    onBackground="neutral-weak"
+                  >
+                    Jun 2019 – Jul 2020
+                  </Text>
+                </Row>
+
+                <Text variant="body-default-s" onBackground="brand-weak">
+                  Secretary · OSIS SMK
+                </Text>
+              </Column>
+            </Column>
+          </Column>
+
           {/* TECHNICAL SKILLS */}
           {about.technical.display && (
             <>
@@ -389,12 +413,19 @@ export default function About() {
 
               <Column fillWidth gap="l">
                 {about.technical.skills.map((skill, index) => (
-                  <Column key={`${skill.title}-${index}`} fillWidth gap="4">
+                  <Column
+                    key={`${skill.title}-${index}`}
+                    fillWidth
+                    gap="4"
+                  >
                     <Text id={skill.title} variant="heading-strong-l">
                       {skill.title}
                     </Text>
 
-                    <Text variant="body-default-m" onBackground="neutral-weak">
+                    <Text
+                      variant="body-default-m"
+                      onBackground="neutral-weak"
+                    >
                       {skill.description}
                     </Text>
 
@@ -413,26 +444,19 @@ export default function About() {
                     )}
 
                     {skill.images && skill.images.length > 0 && (
-                      <Row fillWidth paddingTop="m" gap="12" wrap>
-                        {skill.images.map((image, index) => (
-                          <Row
-                            key={index}
-                            border="neutral-medium"
-                            radius="m"
-                            width={240}
-                            aspectRatio="16 / 9"
-                            overflow="hidden"
-                          >
-                            <Media
-                              enlarge
-                              radius="m"
-                              sizes="240px"
-                              alt={image.alt}
-                              src={image.src}
-                            />
-                          </Row>
-                        ))}
-                      </Row>
+                      <Column fillWidth paddingTop="m">
+                        <Carousel
+                          className={styles.glassCarousel}
+                          controls
+                          indicator={false}
+                          sizes="(max-width: 960px) 100vw, 960px"
+                          aspectRatio="16 / 9"
+                          items={skill.images.map((image) => ({
+                            slide: image.src,
+                            alt: image.alt,
+                          }))}
+                        />
+                      </Column>
                     )}
                   </Column>
                 ))}
@@ -441,43 +465,42 @@ export default function About() {
           )}
 
           {/* SOFT SKILLS */}
-          <Column fillWidth gap="m" marginTop="40">
-            <Heading
-              as="h2"
-              id="Soft Skills"
-              variant="display-strong-s"
-              marginBottom="m"
-            >
-              Soft Skills
-            </Heading>
+<Column fillWidth gap="m" marginTop="32" marginBottom="40">
+  <Heading
+    as="h2"
+    id="Soft Skills"
+    variant="display-strong-s"
+    marginBottom="m"
+  >
+    Soft Skills
+  </Heading>
 
-            <Text variant="body-default-m" onBackground="neutral-weak">
-              Komunikasi interpersonal, pelayanan pelanggan, kerja sama tim,
-              pemecahan masalah, ketelitian, manajemen waktu, adaptasi,
-              kreativitas, inisiatif, tanggung jawab, serta kemampuan bekerja
-              secara sistematis dan sesuai prosedur.
-            </Text>
-          </Column>
+  <Text variant="body-default-m" onBackground="neutral-weak">
+    Komunikasi yang baik, active listening, memahami kebutuhan pelanggan,
+    complaint handling dan problem-solving, ketelitian, tanggung jawab,
+    adaptasi, kerja sama tim, serta kemampuan bekerja secara efektif
+    di bawah tekanan.
+  </Text>
+</Column>
 
-          {/* HARD SKILLS */}
-          <Column fillWidth gap="m" marginTop="32" marginBottom="40">
-            <Heading
-              as="h2"
-              id="Hard Skills"
-              variant="display-strong-s"
-              marginBottom="m"
-            >
-              Hard Skills
-            </Heading>
+{/* HARD SKILLS */}
+<Column fillWidth gap="m" marginTop="32" marginBottom="40">
+  <Heading
+    as="h2"
+    id="Hard Skills"
+    variant="display-strong-s"
+    marginBottom="m"
+  >
+    Hard Skills
+  </Heading>
 
-            <Text variant="body-default-m" onBackground="neutral-weak">
-              Menguasai Microsoft Office (Word, Excel dan PowerPoint), Internet of Things
-              (ESP32 dan Arduino), Firebase, pemrograman web (HTML, CSS,
-              JavaScript), UI/UX dasar, troubleshooting hardware dan software,
-              basic networking, pengolahan data, serta editing desain dan video
-              menggunakan Canva dan CapCut.
-            </Text>
-          </Column>
+  <Text variant="body-default-m" onBackground="neutral-weak">
+    Customer Service, Complaint Handling, Data Entry, Data Recapitulation,
+    Microsoft Word, Microsoft Excel, Google Sheets (VLOOKUP dan Pivot Table),
+    Administrative Management, Cashier Operation, Sales Administration,
+    Stock Opname, Product Promotion, serta Document Management.
+  </Text>
+</Column>
         </Column>
       </Row>
     </Column>

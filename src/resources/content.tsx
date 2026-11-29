@@ -133,7 +133,33 @@ const about: About = {
         concerns were handled appropriately.
       </>,
     ],
-    images: [],
+    images: [
+  {
+    src: "/images/experience/csfoto.jpeg",
+    alt: "Shilvia during her customer service internship at PDAM",
+    width: 640,
+    height: 360,
+  },
+  {
+    src: "/images/experience/kdua.png",
+    alt: "Customer service activities at PDAM Surakarta",
+    width: 640,
+    height: 360,
+  },
+  {
+    src: "/images/experience/diri.jpeg",
+    alt: "Customer service activities at PDAM Surakarta",
+    width: 640,
+    height: 360,
+  },
+  {
+    src: "/images/experience/csp2.jpeg",
+    alt: "Customer service activities at PDAM Surakarta",
+    width: 640,
+    height: 360,
+  },
+],
+
   },
   {
     company: "Waroeng Kuota",
@@ -153,7 +179,27 @@ const about: About = {
         customer service.
       </>,
     ],
-    images: [],
+    images: [
+      {
+    src: "/images/wk/wk.jpeg",
+    alt: "Waoroeng Kuota counter staff assisting customers",
+    width: 640,
+    height: 360,
+  },
+  {
+    src: "/images/wk/pwk.jpeg",
+    alt: "Waroeng Kuota counter staff assisting customers",
+    width: 640,
+    height: 360,
+  },
+  {
+    src: "/images/wk/wkj.png",
+    alt: "Waroeng Kuota counter staff assisting customers",
+    width: 640,
+    height: 360,
+  },
+
+    ],
   },
   {
     company: "J.CO Donuts & Coffee",
@@ -234,35 +280,68 @@ const about: About = {
         { name: "Complaint Handling", icon: "email" },
         { name: "Communication", icon: "email" },
       ],
-      images: [],
-    },
+      images: [
+          {
+    src: "/images/experience/pdam02.jpeg",
+    alt: " Customer service activities at PDAM Surakarta",
+    width: 640,
+    height: 360,
+  },
+            {
+    src: "/images/experience/mkt.jpeg",
+    alt: " Customer service activities at PDAM Surakarta",
+    width: 640,
+    height: 360,
+  },
+   {
+    src: "/images/experience/pdam2.jpeg",
+    alt: "Customer service activities at PDAM Surakarta",
+    width: 640,
+    height: 360,
+  },
+    
     {
-      title: "Administration & Data Management",
-      description: <>
-        Familiar with administrative tasks, data recording, report preparation,
-        document organization, and supporting daily office activities.
-      </>,
-      tags: [
-        { name: "Administration", icon: "grid" },
-        { name: "Data Entry", icon: "grid" },
-        { name: "Data Recapitulation", icon: "grid" },
-        { name: "Documentation", icon: "grid" },
+    src: "/images/experience/nw.jpeg",
+    alt: " Customer service activities at PDAM Surakarta",
+    width: 640,
+    height: 360,
+  },
+      {
+    src: "/images/experience/pdam3.jpeg",
+    alt: "Customer service activities at PDAM Surakarta",
+    width: 640,
+    height: 360,
+  },
       ],
-      images: [],
     },
     {
-      title: "Business Operations & Sales Administration",
+      title: "Administration, Data Management & Business Operations",
       description: <>
-        Experienced in supporting counter operations, sales administration,
-        product information, transaction recording, and daily business activities.
+        Experienced in sales administration, transaction and data recording, stock management, product information, and supporting daily business operations through organized administrative processes.
       </>,
       tags: [
         { name: "Business Operations", icon: "grid" },
         { name: "Sales Administration", icon: "grid" },
         { name: "Product Information", icon: "grid" },
         { name: "Transaction Recording", icon: "grid" },
+         { name: "Data Recapitulation", icon: "grid" },
+        { name: "Stock Management", icon: "grid" },
       ],
-      images: [],
+      images: [
+           {
+    src: "/images/konter/spread.png",
+    alt: "Counter operations and sales administration",
+    width: 640,
+    height: 360,
+  },
+
+  {
+    src: "/images/konter/spread2.png",
+    alt: "Counter operations and sales administration",
+    width: 640,
+    height: 360,
+  }
+      ],
     },
     {
       title: "Cashier & Retail Operations",
@@ -276,7 +355,20 @@ const about: About = {
         { name: "Retail Service", icon: "grid" },
         { name: "Customer Service", icon: "person" },
       ],
-      images: [],
+      images: [
+           {
+    src: "/images/kasir/kasir1.jpeg",
+    alt: "jco cashier operations and customer transactions",
+    width: 640,
+    height: 360,
+  },
+  {
+    src: "/images/kasir/kasir2.jpeg",
+    alt: "jco cashier operations and customer transactions",
+    width: 640,
+    height: 360,
+  }
+      ],
     },
     {
       title: "Office & Digital Tools",
@@ -290,11 +382,55 @@ const about: About = {
         { name: "Google Sheets", icon: "grid" },
         { name: "Microsoft Office", icon: "grid" },
       ],
-      images: [],
+      images: [
+        {
+          src: "/images/office/rmh.png",
+          alt: "microsoft office tools for administration and data management",
+          width: 640,
+          height: 360,
+        },
+        {
+          src: "/images/office/skotel1.png",
+          alt: "microsoft office tools for administration and data management",
+          width: 640,
+          height: 360,
+        },
+{
+          src: "/images/office/skotel2.png",
+          alt: "microsoft office tools for administration and data management",
+          width: 640,
+          height: 360,
+        },
+        {
+          src: "/images/office/alatbahan.png",
+          alt: "microsoft office tools for administration and data management",
+          width: 640,
+          height: 360,
+        },
+        {
+          src: "/images/office/alatbahan2.png",
+          alt: "microsoft office tools for administration and data management",
+          width: 640,
+          height: 360,
+        },
+       {
+          src: "/images/office/timeline.png",
+          alt: "microsoft office tools for administration and data management",
+          width: 640,
+          height: 360,
+        },
+        {
+          src: "/images/office/timeline2.png",
+          alt: "microsoft office tools for administration and data management",
+          width: 640,
+          height: 360,
+        }, 
+      ],
     },
   ],
-},
-          }
+}
+};
+
 const blog: Blog = {
   path: "/blog",
   label: "Blog",

@@ -13,22 +13,22 @@ import {
 import { baseURL, person } from "@/resources";
 
 const certificates = [
-  {
-    title: "English Proficiency Test (TOEFL Prediction)",
-    issuer: "English Proficiency Test",
-    date: "Details to be updated",
-    description:
-      "English proficiency assessment covering listening comprehension, structure and written expression, and reading comprehension.",
-    image: "/images/certificates/toefl-certificate.png",
-    category: "Language Certification",
-  },
+ {
+  title: "Certificate of Achievement – TOEFL Prediction Test",
+  issuer: "Central Course",
+  date: "28 November 2026",
+  description:
+    "English proficiency assessment covering listening comprehension, structure and written expression, and reading comprehension.",
+  image: "/images/certificates/toefl-certificate.png",
+  category: "Language Certification",
+},
   {
     title: "Internship Completion Certificate",
     issuer: "Perumda Air Minum Kota Surakarta",
-    date: "February 2026 – Present",
+    date: "July 2026",
     description:
       "Completed an internship in the Customer Service (Call Center & Marketing) Division. Responsibilities included handling customer complaints, providing service information, managing complaint data, coordinating follow-ups with related divisions, processing data using Microsoft Excel, preparing reports, and supporting service marketing activities. This experience strengthened skills in customer service, communication, administration, data analysis, problem solving, and teamwork.",
-    image: "/images/certificates/internship-pdam.png",
+    image: "/images/certificates/pdamsertif.jpeg",
     category: "Internship",
   },
   {
@@ -37,7 +37,7 @@ const certificates = [
     date: "June 2022 – June 2025",
     description:
       "Professional competency certification in Store Sales Assistant.",
-    image: "/images/certificates/store-sales-assistant.png",
+    image: "/images/certificates/bnsp.png",
     category: "Professional Certification",
   },
 ];
